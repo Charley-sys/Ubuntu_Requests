@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 import uuid
 
 def fetch_image():
-    print("🌍 The Wisdom of Ubuntu: 'I am because we are'")
+    print(" The Wisdom of Ubuntu: 'I am because we are'")
     print("This program fetches and organizes images from the global community.\n")
 
     # Prompt user for URL
@@ -34,12 +34,12 @@ def fetch_image():
             for chunk in response.iter_content(1024):
                 file.write(chunk)
 
-        print(f"✅ Image successfully fetched and saved as: {file_path}")
+        print(f" Image successfully fetched and saved as: {file_path}")
 
     except requests.exceptions.RequestException as e:
-        print(f"❌ Unable to fetch image. Reason: {e}")
+        print(f" Unable to fetch image. Reason: {e}")
     except Exception as e:
-        print(f"⚠️ An unexpected error occurred: {e}")
+        print(f" An unexpected error occurred: {e}")
 
 if __name__ == "__main__":
     fetch_image()
